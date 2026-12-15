@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Pedro Muniz Falcão | Médico · Recife</title>
+<meta name="description" content="Emagrecimento saudável e longevidade em Recife e São Paulo. Agende sua consulta com o Dr. Pedro Muniz Falcão.">
+<meta name="theme-color" content="#19332C">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Dr. Pedro Muniz Falcão | Médico">
+<meta property="og:description" content="Emagrecimento saudável e longevidade, com cuidado de verdade. Agende sua consulta.">
+<meta property="og:image" content="https://amandakatherinne.github.io/bio-dr-pedro/v7-capa.jpg">
+<link rel="icon" type="image/png" href="favicon-dp.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Figtree:wght@400;600&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="v7-capa.jpg">
+<!-- ONDE TROCAR: links procure "LINK:" · números de WhatsApp na janela "Agendar" (final do arquivo) · foto do prédio: arquivo predio.jpg nesta pasta -->
+<style>
+/* ===== Tokens ===== */
+:root{--fundo:#F3F6F4;--cinza:#DFDBD8;--bege:#B2ACA5;--tinta:#1B2A25;--apoio:#4A5A53;--verde:#19332C;--verde-2:#26453B;--fio:rgba(178,172,165,.6);--ouro:#B38B35;--prata:#C2C7CD;--r-lg:16px;--r-hero:40px;
+--sans:'Figtree',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--marca:'Sora','Figtree',-apple-system,sans-serif;--r:12px;--ease:cubic-bezier(.2,.7,.2,1);--m:20px}
+/* ===== Base ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:var(--fundo)}
+body{min-height:100vh;min-height:100dvh;background:var(--fundo);color:var(--tinta);font-family:var(--sans);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;display:flex;justify-content:center}
+.pagina{width:100%;max-width:440px;overflow:hidden;background:var(--fundo);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:max(26px,env(safe-area-inset-bottom))}
+html:has(dialog[open]){overflow:hidden}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+.seta{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;flex:none;transition:transform .3s var(--ease)}
+
+/* ===== Componentes ===== */
+/* Topo: foto + nome (cabe no começo da tela) */
+.topo{position:relative;background:var(--verde);color:#fff;overflow:hidden;border-radius:0 0 var(--r-hero) var(--r-hero);padding:clamp(250px,40svh,300px) var(--m) 20px}
+.topo img.f{position:absolute;left:0;top:0;width:100%;height:clamp(340px,52svh,420px);object-fit:cover;object-position:50% 12%;display:block;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 46%,rgba(0,0,0,.6) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 46%,rgba(0,0,0,.6) 72%,transparent 100%)}
+.topo .mono{position:absolute;z-index:2;top:max(16px,env(safe-area-inset-top));left:var(--m);width:26px;height:auto}
+.topo .conteudo{position:relative;z-index:2}
+.topo .kicker{margin-top:12px;color:var(--bege)}
+.topo .frase{color:var(--cinza)}
+.topo a:focus-visible,.topo button:focus-visible{outline-color:#fff}
+.topo .btn.cheio{background:var(--cinza);color:var(--verde);border-color:var(--cinza)}
+.topo .btn.cheio:active{background:#cfcac6;color:var(--verde)}
+.topo .btn.cheio::before,.topo .btn.cheio::after{background:conic-gradient(from var(--ang),transparent 0 58%,rgba(255,255,255,.3) 72%,#fff 92%,transparent 100%)}
+.topo .nota{color:var(--cinza);background:none}
+.topo .nota b{color:#fff}
+.topo .nota .est{color:#D9B45F}
+.topo .nota .seta{color:var(--cinza)}
+h1{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:600;font-size:clamp(34px,10.2vw,40px);line-height:1.04;letter-spacing:-.035em;text-wrap:balance;color:#fff;text-shadow:0 1px 16px rgba(0,0,0,.3)}
+
+.corpo{padding:0 var(--m)}
+.kicker{font:400 13px var(--marca);letter-spacing:.01em;color:var(--apoio)}
+.frase{margin-top:6px;font:300 18px/1.35 var(--marca);letter-spacing:-.01em;text-wrap:balance;color:var(--tinta);max-width:32ch}
+
+/* Botões principais */
+.botoes{display:grid;gap:12px;margin-top:20px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:58px;padding:0 20px;border-radius:var(--r);border:1px solid var(--verde);background:transparent;color:var(--verde);font:400 16px var(--marca);text-decoration:none;transition:background .25s,color .25s,transform .15s}
+.btn.cheio{background:var(--verde);color:#fff}
+.btn:active{transform:translateY(1px);background:var(--verde-2);color:#fff}
+.btn small{display:block;margin-top:2px;font:400 13px var(--marca);opacity:.82}
+.nota{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;margin-top:12px;padding:0 4px;background:linear-gradient(90deg,var(--fio),transparent) bottom/100% 1px no-repeat;text-decoration:none;color:var(--tinta);font:400 14px var(--marca)}
+.nota .l{display:flex;align-items:center;gap:10px}
+.nota b{font:600 20px var(--marca);letter-spacing:-.02em}
+.nota .est{letter-spacing:.04em;color:var(--ouro);font-size:14px}
+.nota .seta{color:var(--verde)}
+
+/* Consultórios: botões com foto */
+.sec{margin-top:28px;font:400 13px var(--marca);color:var(--apoio)}
+.tiles{display:grid;gap:6px;margin-top:12px}
+.tile{position:relative;display:flex;align-items:center;gap:14px;padding:12px;border-radius:var(--r);background:#fff;box-shadow:inset 0 0 0 1px var(--fio);color:var(--tinta);text-decoration:none;transition:transform .2s}
+.tile img{width:84px;height:84px;border-radius:8px;object-fit:cover;object-position:50% 50%;display:block;flex:none;background:var(--verde)}
+.tile img.sp{object-position:50% 62%}
+.tile .tx{flex:1;min-width:0;display:flex;align-items:center;gap:10px}
+.tile .tx>div{flex:1;min-width:0}
+.tile h2{font:400 20px var(--marca);letter-spacing:-.02em;color:var(--tinta)}
+.tile p{margin-top:4px;font:400 13px/1.4 var(--marca);color:var(--apoio);text-wrap:pretty}
+.tile .seta{width:22px;height:22px;color:var(--verde)}
+
+/* Depoimentos */
+.deps{display:flex;margin:12px calc(var(--m)*-1) 0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 0 4px var(--m);scroll-padding-left:var(--m);-webkit-overflow-scrolling:touch}
+.deps::-webkit-scrollbar{display:none}
+.dep{flex:0 0 80%;min-width:0;scroll-snap-align:start;padding:2px 20px 2px 0;margin-right:20px;border-right:1px solid var(--fio)}
+.dep:last-child{border-right:0;margin-right:var(--m)}
+.dep blockquote{font:300 18px/1.38 var(--marca);letter-spacing:-.01em;text-wrap:pretty;color:var(--tinta)}
+.dep figcaption{margin-top:12px;font:400 13px var(--marca);color:var(--apoio)}
+.mais{display:flex;gap:24px;margin-top:8px}
+.mais a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:400 14px var(--marca);color:var(--verde);text-decoration:underline;text-decoration-color:var(--bege);text-decoration-thickness:1px;text-underline-offset:6px}
+.fim{margin-top:32px;padding-top:20px;background:linear-gradient(90deg,var(--fio),transparent) top/100% 1px no-repeat;display:flex;align-items:center;gap:12px;font:300 13px var(--marca);color:var(--apoio)}
+.fim img{width:30px;height:auto;filter:brightness(.62) saturate(.9)}
+@media (hover:hover){.btn:hover{background:var(--verde-2);color:#fff;border-color:var(--verde-2)}.topo .btn.cheio:hover{background:#fff;color:var(--verde);border-color:#fff}.btn:hover .seta,.tile:hover .seta,.mais a:hover .seta,.nota:hover .seta{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.tile:active{transform:scale(.99)}.nota:active{opacity:.7}
+.tile:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+.deps:focus-visible{outline:2px solid var(--verde);outline-offset:2px;border-radius:var(--r)}
+
+button.btn{width:100%;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none}
+/* ===== Janela de escolha da cidade ===== */
+.cidades{border:0;padding:0;background:transparent;max-width:none;width:100%;max-height:none;margin:0;position:fixed;inset:auto 0 0 0;overflow:visible}
+.cidades::backdrop{background:rgba(20,32,28,.55)}
+.cidades[open]{animation:sobe .4s var(--ease)}
+@keyframes sobe{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.folha{max-width:440px;margin:0 auto;padding:14px var(--m) max(24px,env(safe-area-inset-bottom));background:var(--fundo);border-radius:var(--r-lg) var(--r-lg) 0 0}
+.alca{display:block;width:40px;height:3px;border-radius:2px;background:var(--bege);margin:0 auto 20px}
+.folha h2{font:400 20px var(--marca);letter-spacing:-.02em;margin-bottom:8px}
+.cidade{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px;border-top:1px solid var(--fio);color:var(--tinta);text-decoration:none}
+.cidade:first-of-type{margin-top:10px}
+.cidade strong{display:block;font:400 20px var(--marca);letter-spacing:-.02em}
+.cidade small{display:block;margin-top:3px;font:400 13px var(--marca);color:var(--apoio)}
+.cidade .seta{width:22px;height:22px;color:var(--verde)}
+.fechar{display:block;margin:10px auto 0;min-height:44px;padding:0 18px;background:none;border:0;color:var(--apoio);font:300 14px var(--marca);cursor:pointer}
+@media (prefers-reduced-motion:reduce){.cidades[open]{animation:none}}
+/* Raio de luz percorrendo a borda do botão Agendar consulta */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+.btn.cheio{position:relative;isolation:isolate}
+.btn.cheio::before,.btn.cheio::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:2px;pointer-events:none;background:conic-gradient(from var(--ang),transparent 0 60%,rgba(194,199,205,.3) 74%,var(--prata) 88%,#F7F9FB 96%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask-composite:exclude;animation:raio 2.8s linear infinite}
+.btn.cheio::after{filter:blur(6px);opacity:.85}
+@keyframes raio{to{--ang:360deg}}
+@media (prefers-reduced-motion:reduce){.btn.cheio::before,.btn.cheio::after{animation:none}}
+/* ===== Fundo único: página inteira no verde da marca, sem divisões ===== */
+html{background:var(--verde)}
+body,.pagina{background:transparent}
+.topo{border-radius:0;box-shadow:none;padding-bottom:0;background:transparent}
+/* Fundo moderno (GetLayers · Emerald Silk Waves), vídeo suave em loop atrás de tudo */
+.fundo{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--verde)}
+.fundo video{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}
+.fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,35,29,.6) 0,rgba(15,35,29,.45) 40%,rgba(15,35,29,.62) 100%)}
+@media (prefers-reduced-motion:reduce){.fundo video{display:none}.fundo{background:var(--verde) url(fundo-getlayers/silk-poster.jpg) center/cover}}
+a:focus-visible,button:focus-visible,.deps:focus-visible,.tile:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sec{color:var(--bege)}
+.tile{background:rgba(255,255,255,.055);box-shadow:inset 0 0 0 1px rgba(223,219,216,.16);color:#fff}
+.tile h2{color:#fff}
+.tile p{color:rgba(223,219,216,.86)}
+.tile .seta{color:var(--cinza)}
+.dep blockquote{color:#fff}
+.dep figcaption{color:var(--bege)}
+.dep{border-right-color:rgba(178,172,165,.28)}
+.mais a{color:var(--cinza);text-decoration-color:var(--bege)}
+.fim{color:var(--bege);background:linear-gradient(90deg,rgba(178,172,165,.4),transparent) top/100% 1px no-repeat}
+.fim img{filter:none;opacity:.75}
+.folha a:focus-visible,.folha button:focus-visible{outline-color:var(--verde)}
+
+/* ===== UX: ajustes de leitura e toque (ux-designer) ===== */
+/* 1. Foto numa caixa só: foto + escurecimento + dissolvência saem JUNTOS pela mesma máscara
+   (todas chegam a 0 no pé da caixa, então não existe borda: abaixo dela só há o fundo animado contínuo) */
+.topo::before,.topo::after{content:none}
+.topo .foto{position:absolute;left:0;right:0;top:0;height:calc(min(112vw,500px) - 37px);z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 58%,rgba(0,0,0,1.000) 58.0%,rgba(0,0,0,0.980) 61.2%,rgba(0,0,0,0.926) 64.5%,rgba(0,0,0,0.844) 67.8%,rgba(0,0,0,0.741) 71.0%,rgba(0,0,0,0.624) 74.2%,rgba(0,0,0,0.500) 77.5%,rgba(0,0,0,0.376) 80.8%,rgba(0,0,0,0.259) 84.0%,rgba(0,0,0,0.156) 87.2%,rgba(0,0,0,0.074) 90.5%,rgba(0,0,0,0.020) 93.8%,rgba(0,0,0,0.000) 97.0%);mask-image:linear-gradient(180deg,#000 0,#000 58%,rgba(0,0,0,1.000) 58.0%,rgba(0,0,0,0.980) 61.2%,rgba(0,0,0,0.926) 64.5%,rgba(0,0,0,0.844) 67.8%,rgba(0,0,0,0.741) 71.0%,rgba(0,0,0,0.624) 74.2%,rgba(0,0,0,0.500) 77.5%,rgba(0,0,0,0.376) 80.8%,rgba(0,0,0,0.259) 84.0%,rgba(0,0,0,0.156) 87.2%,rgba(0,0,0,0.074) 90.5%,rgba(0,0,0,0.020) 93.8%,rgba(0,0,0,0.000) 97.0%)}
+.topo .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,35,29,0) 0,rgba(15,35,29,0) 40%,rgba(15,35,29,0.000) 40.0%,rgba(15,35,29,0.025) 46.0%,rgba(15,35,29,0.092) 52.0%,rgba(15,35,29,0.190) 58.0%,rgba(15,35,29,0.310) 64.0%,rgba(15,35,29,0.440) 70.0%,rgba(15,35,29,0.570) 76.0%,rgba(15,35,29,0.690) 82.0%,rgba(15,35,29,0.788) 88.0%,rgba(15,35,29,0.855) 94.0%,rgba(15,35,29,0.880) 100.0%)}
+.topo img.f{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 94%;-webkit-mask-image:none;mask-image:none}
+/* 2. Véu mais firme e uniforme: faixas claras da seda não cruzam texto */
+.fundo::after{background:linear-gradient(180deg,rgba(15,35,29,.55) 0,rgba(15,35,29,.6) 40%,rgba(15,35,29,.72) 100%)}
+/* 3. Faixa da nota e cartões com base própria (contraste mínimo garantido) */
+.topo .nota{background:rgba(15,35,29,.62);border-radius:var(--r);padding:0 14px;box-shadow:inset 0 0 0 1px rgba(223,219,216,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.tile{background:rgba(15,35,29,.74);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.tile p{color:var(--cinza);font-size:13.5px}
+/* 4. Textos pequenos sobem de 13 para 14px e de bege para cinza claro */
+.kicker,.sec{font-size:14px}
+.sec{color:var(--cinza)}
+.topo .kicker{color:var(--cinza);opacity:.9}
+.topo .frase{color:#fff}
+.dep figcaption{color:var(--cinza);font-size:14px}
+.btn small{font-size:14px;opacity:.9}
+.fim{color:var(--cinza)}
+/* 5. Carrossel: alvo de toque maior e aviso de que há mais cartões */
+.deps{padding-bottom:8px}
+.dep{flex-basis:84%}
+/* 6. Janela de cidades: texto escuro garantido (o dialog herdava branco) e sem anel no primeiro item */
+.cidades{color:var(--tinta)}
+.folha h2{color:var(--tinta);font-size:21px;margin-bottom:6px}
+.folha h2:focus{outline:none}
+.cidade small{font-size:14px;color:#3E4E47}
+.cidade{min-height:76px}
+.fechar{min-height:48px;font-size:15px;font-weight:400;color:#3E4E47}
+.cidade:active{background:rgba(25,51,44,.06)}
+.fundo iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+/* entrada suave do fundo: nasce do verde da marca, devagar, sem pulo no começo */
+@keyframes fundoEntra{0%{opacity:0}35%{opacity:.18}100%{opacity:1}}
+.fundo iframe{opacity:0;animation:fundoEntra 3.2s cubic-bezier(.22,.61,.36,1) .5s forwards}
+@media (prefers-reduced-motion:reduce){.fundo iframe{opacity:1;animation:none}}/* sombra suave no nome (UX): leitura sobre a camisa clara */
+h1{text-shadow:0 1px 3px rgba(8,22,17,.55),0 2px 22px rgba(8,22,17,.70)}
+/* nome numa linha só: o tamanho acompanha a largura da tela */
+h1{white-space:nowrap;text-wrap:nowrap;font-size:clamp(23px,calc((min(100vw,440px) - 40px)/11.9),34px);letter-spacing:-.03em}
+/* textos abaixo do nome centralizados */
+.topo h1,.topo .kicker,.topo .frase{text-align:center}
+/* hierarquia: nome em destaque, apoio menor, mais leve e colado ao nome */
+.topo .frase{margin-top:5px;max-width:none;white-space:nowrap;text-wrap:nowrap;font-size:clamp(13px,3.7vw,15.5px);font-weight:300;letter-spacing:.005em;color:var(--cinza)}
+.topo .frase{margin-left:auto;margin-right:auto}
+
+/* efeito começa a partir do botão "Agendar consulta": acima dele só o verde da marca; abaixo, o cetim nasce aos poucos (sem borda) */
+body{position:relative}
+.fundo{position:absolute;left:0;right:0;bottom:0;top:var(--fx-top,520px);inset-inline:0;z-index:-1;
+-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 12%,rgba(0,0,0,.16) 28%,rgba(0,0,0,.38) 46%,rgba(0,0,0,.66) 66%,rgba(0,0,0,.88) 84%,#000 100%);
+mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 12%,rgba(0,0,0,.16) 28%,rgba(0,0,0,.38) 46%,rgba(0,0,0,.66) 66%,rgba(0,0,0,.88) 84%,#000 100%);
+-webkit-mask-size:100% 260px;mask-size:100% 260px;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.fundo{-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 12%,rgba(0,0,0,.16) 28%,rgba(0,0,0,.38) 46%,rgba(0,0,0,.66) 66%,rgba(0,0,0,.88) 84%,#000 100%),linear-gradient(#000,#000);mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,.04) 12%,rgba(0,0,0,.16) 28%,rgba(0,0,0,.38) 46%,rgba(0,0,0,.66) 66%,rgba(0,0,0,.88) 84%,#000 100%),linear-gradient(#000,#000);-webkit-mask-size:100% 260px,100% 100%;mask-size:100% 260px,100% 100%;-webkit-mask-position:0 0,0 260px;mask-position:0 0,0 260px;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+
+/* bloco nome + apoio + botão + nota desce 22px; espaço até "Como chegar" diminui na mesma medida */
+.topo{padding-top:calc(clamp(250px,40svh,300px) - 15px)}
+.sec.sec-como{margin-top:0}
+.topo{padding-bottom:12px !important;overflow:visible}
+
+/* efeito mais embaçado: cetim desfocado, sem bordas duras */
+.fundo iframe{-webkit-filter:blur(22px) saturate(.95);filter:blur(22px) saturate(.95);transform:scale(1.14);transform-origin:50% 50%;will-change:filter}
+
+/* botão "Agendar consulta" pulsando: anel suave que se expande e some + respiro de leve (a cada 2,6 s) */
+@keyframes pulsoBotao{
+0%{-webkit-filter:drop-shadow(0 0 0 rgba(223,219,216,0));filter:drop-shadow(0 0 0 rgba(223,219,216,0));transform:scale(1)}
+25%{-webkit-filter:drop-shadow(0 0 8px rgba(223,219,216,.4)) drop-shadow(0 0 22px rgba(223,219,216,.2));filter:drop-shadow(0 0 8px rgba(223,219,216,.4)) drop-shadow(0 0 22px rgba(223,219,216,.2));transform:scale(1.035)}
+75%,100%{-webkit-filter:drop-shadow(0 0 0 rgba(223,219,216,0)) drop-shadow(0 0 36px rgba(223,219,216,0));filter:drop-shadow(0 0 0 rgba(223,219,216,0)) drop-shadow(0 0 36px rgba(223,219,216,0));transform:scale(1)}}
+.btn.cheio.agendar{outline:0;animation:pulsoBotao 2.2s ease-in-out .6s infinite;will-change:transform,filter}
+.btn.cheio.agendar:active{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.btn.cheio.agendar{animation:none}}
+
+/* ===== Botões com relevo 3D: luz no topo, espessura embaixo, afundam ao toque ===== */
+.topo .btn.cheio.agendar{background:linear-gradient(180deg,#F4F1EE 0%,#E3DFDC 46%,#CFCAC5 100%);border-color:transparent;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 1px 2px rgba(5,14,11,.22),0 6px 12px -7px rgba(5,14,11,.38);
+transition:translate .12s ease,box-shadow .12s ease}
+.topo .btn.cheio.agendar:active{translate:0 4px;background:linear-gradient(180deg,#E9E5E2 0%,#D8D3CF 100%);color:var(--verde);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 1px 1px rgba(5,14,11,.2),0 2px 6px -4px rgba(5,14,11,.32)}
+.topo .nota,.tile{background:linear-gradient(180deg,rgba(44,76,65,.86) 0%,rgba(15,35,29,.86) 100%);
+box-shadow:inset 0 1px 0 rgba(223,219,216,.20),inset 0 0 0 1px rgba(223,219,216,.09),0 2px 0 #14291F,0 6px 10px -7px rgba(5,14,11,.32);
+transition:translate .12s ease,box-shadow .12s ease}
+.topo .nota:active,.tile:active{opacity:1;transform:none;translate:0 2px;
+box-shadow:inset 0 1px 0 rgba(223,219,216,.14),inset 0 0 0 1px rgba(223,219,216,.07),0 0 0 #14291F,0 2px 5px -4px rgba(5,14,11,.3)}
+@media (hover:hover){.topo .btn.cheio.agendar:hover{background:linear-gradient(180deg,#FFFFFF 0%,#EFECE9 50%,#DAD6D2 100%);border-color:transparent}}
+
+/* ===== Alívio: botões leves, sem espessura nem sombra pesada; só um fio de luz no topo ===== */
+.topo .btn.cheio.agendar{background:linear-gradient(180deg,#EBE8E5 0%,#DFDBD8 100%);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 4px 10px -8px rgba(5,14,11,.28)}
+.topo .btn.cheio.agendar:active{translate:0 1px;background:#D6D2CE;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.topo .nota,.tile{background:rgba(15,35,29,.5);
+box-shadow:inset 0 1px 0 rgba(223,219,216,.12),inset 0 0 0 1px rgba(223,219,216,.12)}
+.topo .nota:active,.tile:active{translate:0 1px;box-shadow:inset 0 0 0 1px rgba(223,219,216,.12)}
+@media (hover:hover){.topo .btn.cheio.agendar:hover{background:linear-gradient(180deg,#F4F2F0 0%,#E8E5E2 100%)}}
+
+/* nome + frase descem 10px, ficando mais perto do botão (o botão e o resto não se movem) */
+.topo h1,.topo .frase{position:relative;top:10px}
+
+/* ===== Janela de cidades em vidro, igual aos outros botões ===== */
+.cidades{color:#fff}
+.folha{background:rgba(14,32,26,.97);-webkit-backdrop-filter:blur(26px) saturate(1.1);backdrop-filter:blur(26px) saturate(1.1);
+box-shadow:inset 0 1px 0 rgba(223,219,216,.18),inset 0 0 0 1px rgba(223,219,216,.08)}
+.alca{background:rgba(223,219,216,.45)}
+.folha h2{color:#fff}
+.cidade{min-height:76px;padding:0 18px;margin-top:8px;border-top:0;border-radius:var(--r);color:#fff;
+background:rgba(15,35,29,.5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+box-shadow:inset 0 1px 0 rgba(223,219,216,.12),inset 0 0 0 1px rgba(223,219,216,.12);transition:translate .12s ease}
+.cidade:first-of-type{margin-top:12px}
+.cidade strong{color:#fff}
+.cidade small{color:var(--cinza)}
+.cidade .seta{color:var(--cinza)}
+.cidade:active{background:rgba(15,35,29,.5);translate:0 1px}
+.fechar{color:var(--cinza)}
+.folha a:focus-visible,.folha button:focus-visible{outline-color:#fff}
+
+/* ===== Botões de cidade no estilo vidro da Apple (iOS "Liquid Glass") ===== */
+.folha{background:
+radial-gradient(90% 70% at 12% 0%,rgba(70,125,104,.50),rgba(70,125,104,0) 62%),
+radial-gradient(80% 70% at 96% 78%,rgba(52,98,82,.42),rgba(52,98,82,0) 60%),
+rgba(14,32,26,.97)}
+.cidade{position:relative;overflow:hidden;isolation:isolate;border-radius:26px;padding:0 22px;
+background:linear-gradient(135deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.07) 48%,rgba(255,255,255,.13) 100%);
+-webkit-backdrop-filter:blur(22px) saturate(1.9) brightness(1.08);backdrop-filter:blur(22px) saturate(1.9) brightness(1.08);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(255,255,255,.20),0 8px 22px -12px rgba(0,0,0,.55)}
+.cidade::before{content:"";position:absolute;left:0;right:0;top:0;height:52%;z-index:-1;pointer-events:none;border-radius:26px 26px 60% 60%/26px 26px 18px 18px;
+background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,0))}
+.cidade strong{font-weight:500}
+.cidade small{color:rgba(255,255,255,.78)}
+.cidade .seta{color:#fff;opacity:.9}
+.cidade:active{background:linear-gradient(135deg,rgba(255,255,255,.30) 0%,rgba(255,255,255,.12) 48%,rgba(255,255,255,.20) 100%);translate:0 1px;transform:scale(.99)}
+
+/* foto de Recife: saguão do RioMar */
+.tile img.rec{object-position:50% 40%}
+
+/* Depoimentos espiam no fim da 1ª tela: sinal de que a página continua */
+.sec-dep{margin-top:12px !important}
+.sec-dep + .deps{margin-top:6px !important}
+
+/* Cartões de endereço mais compactos: depoimento aparece mais na 1ª tela */
+.tile{padding:8px 12px 8px 8px !important;gap:12px !important}
+.tile img{width:68px !important;height:68px !important;border-radius:7px !important}
+.tile p{margin-top:2px !important;font-size:12.5px !important;line-height:1.3 !important}
+</style>
+</head>
+<body>
+<div class="fundo" aria-hidden="true"><iframe src="fundo-nacarat-002.html" tabindex="-1" title="" scrolling="no"></iframe></div>
+<main class="pagina">
+
+  <header class="topo">
+    <div class="foto"><img class="f" src="v7-capa.jpg" alt="Dr. Pedro Muniz Falcão sorrindo na mesa do consultório" width="1400" height="1867" fetchpriority="high"></div>
+    <img class="mono" src="monograma-bege.png" alt="" width="26" height="26">
+    <div class="conteudo">
+      <h1>Dr. Pedro Muniz Falcão</h1>
+    <p class="frase">Emagrecimento saudável e longevidade.</p>
+
+    <nav class="botoes" aria-label="Agendar consulta">
+      <!-- Abre a janela com Recife e São Paulo. Sem JavaScript, vai ao WhatsApp de Recife. -->
+      <button type="button" class="btn cheio agendar" id="agendar" aria-haspopup="dialog"><span>Agendar consulta<small>WhatsApp · Recife ou São Paulo</small></span><svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <noscript><a class="btn cheio" href="https://wa.me/5587991146903?text=Ol%C3%A1%2C%20vim%20pelo%20Instagram!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Pedro." target="_blank" rel="noopener"><span>Agendar consulta<small>WhatsApp · Recife ou São Paulo</small></span><svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></noscript>
+    </nav>
+
+    <!-- LINK: GOOGLE (abre direto a janela de avaliar) -->
+    <a class="nota" href="https://search.google.com/local/writereview?placeid=ChIJjWottu8fqwcRpIxm1XMW2Lc" target="_blank" rel="noopener" aria-label="4,9 de nota. Avalie sua experiência com o Dr. Pedro no Google">
+      <span class="l"><b>4,9</b><span class="est" aria-hidden="true">★★★★★</span><span>Avalie sua experiência</span></span><svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    </div>
+  </header>
+
+  <div class="corpo">
+    <div class="sec sec-como">Como chegar</div>
+    <div class="tiles">
+      <!-- LINK: MAPA RECIFE -->
+      <a class="tile" href="https://www.google.com/maps/place/Dr.+Pedro+Muniz+Falc%C3%A3o/@-8.0855433,-34.8898077,17z/data=!4m6!3m5!1s0x7ab1fefb62d6a8d:0xb7d81673d5668ca4!8m2!3d-8.0855433!4d-34.8898077!16s%2Fg%2F11yfflnnk2" target="_blank" rel="noopener" aria-label="Como chegar: consultório em Recife, RioMar Trade Center, Av. República do Líbano 251, sala 1202, Pina">
+        <img class="rec" src="recife-saguao.jpg" alt="" width="387" height="516" loading="lazy">
+        <div class="tx"><div><h2>Recife</h2><p>RioMar Trade Center · Av. República do Líbano, 251, sala 1202, Pina</p></div><svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      </a>
+      <!-- LINK: MAPA SÃO PAULO -->
+      <a class="tile" href="https://www.google.com/maps/search/?api=1&query=Innove+Clinic+Alameda+Mamor%C3%A9+535+Alphaville+Barueri+SP" target="_blank" rel="noopener" aria-label="Como chegar: consultório em São Paulo, Innove Clinic, Alameda Mamoré 535, sala 209, Alphaville, Barueri">
+        <img class="sp" src="v7-sp.jpg" alt="" width="1000" height="1333" loading="lazy">
+        <div class="tx"><div><h2>São Paulo</h2><p>Innove Clinic · Al. Mamoré, 535, sala 209, Alphaville, Barueri – SP</p></div><svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      </a>
+    </div>
+
+    <div class="sec sec-dep">O que dizem os pacientes</div>
+    <div class="deps" tabindex="0" aria-label="Depoimentos, deslize para o lado">
+      <figure class="dep"><blockquote>“Extremamente atencioso, humano, acolhedor e com conhecimento científico extraordinário.”</blockquote><figcaption>Viviane Arribas · Local Guide</figcaption></figure>
+      <figure class="dep"><blockquote>“Fazia tempo que eu não era tão acolhida numa consulta como fui com Dr Pedro. Extremamente didático, avalia o paciente como um todo.”</blockquote><figcaption>Ana Monica Ferreira</figcaption></figure>
+      <figure class="dep"><blockquote>“Dr. Pedro tem abordagem integrativa, fez uma anamnese muito completa, é muito atencioso, sanou todas as minhas dúvidas.”</blockquote><figcaption>Luciana Holanda</figcaption></figure>
+      <figure class="dep"><blockquote>“Consulta muito objetiva, profissional e esclarecedora. Dr. Pedro foi atencioso e passou orientações práticas e fáceis de seguir.”</blockquote><figcaption>Jose Lucas Schuler</figcaption></figure>
+      <figure class="dep"><blockquote>“Analisa a necessidade individual de cada paciente, estuda junto a cada um a melhor alternativa de tratamento.”</blockquote><figcaption>Joselia Andrade</figcaption></figure>
+      <figure class="dep"><blockquote>“Consulta bastante minuciosa, verificando todos os aspectos e oferecendo as informações necessárias.”</blockquote><figcaption>Sergio Dantas</figcaption></figure>
+    </div>
+    <div class="mais">
+      <!-- LINK: AVALIAR (janela de avaliação da ficha dele no Google) -->
+      <a href="https://search.google.com/local/writereview?placeid=ChIJjWottu8fqwcRpIxm1XMW2Lc" target="_blank" rel="noopener">Avaliar no Google <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+
+    <div class="fim"><img src="monograma-bege.png" alt="" width="30" height="30" loading="lazy"><span>Dr. Pedro Muniz Falcão</span></div>
+  </div>
+</main>
+<dialog class="cidades" id="cidades" aria-labelledby="cid-t">
+  <div class="folha">
+    <span class="alca" aria-hidden="true"></span>
+    <h2 id="cid-t" tabindex="-1">Onde você quer ser atendido?</h2>
+    <!-- LINK: WHATSAPP RECIFE -->
+    <a class="cidade" href="https://wa.me/5587991146903?text=Ol%C3%A1%2C%20vim%20pelo%20Instagram!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Pedro." target="_blank" rel="noopener">
+      <span><strong>Recife</strong><small>Falar com a equipe no WhatsApp</small></span><svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <!-- LINK: WHATSAPP SÃO PAULO -->
+    <a class="cidade" href="https://wa.me/5511920010909?text=Ol%C3%A1%2C%20vim%20pelo%20Instagram!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Pedro." target="_blank" rel="noopener">
+      <span><strong>São Paulo</strong><small>Falar com a equipe no WhatsApp</small></span><svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <button class="fechar" type="button" id="fechar">Fechar</button>
+  </div>
+</dialog>
+<script>
+(function(){
+  var dg=document.getElementById('cidades'),fe=document.getElementById('fechar'),b=document.getElementById('agendar');
+  if(!dg||!b)return;
+  var recife=dg.querySelector('a.cidade');
+  b.addEventListener('click',function(){
+    try{if(dg.showModal){dg.showModal();var t=document.getElementById('cid-t');if(t)t.focus({preventScroll:true});return}}catch(e){}
+    if(recife)window.open(recife.href,'_blank');
+  });
+  fe.addEventListener('click',function(){try{dg.close()}catch(e){}});
+  dg.addEventListener('click',function(e){if(e.target===dg){try{dg.close()}catch(x){}}});
+})();
+</script>
+
+<script>
+(function(){
+  var box=document.querySelector('.deps');if(!box)return;
+  var itens=[].slice.call(box.querySelectorAll('.dep'));if(itens.length<2)return;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var pausaAte=0,visivel=false,pad=parseFloat(getComputedStyle(box).paddingLeft)||0;
+  function atual(){var b=box.getBoundingClientRect().left+pad,m=0,d=1e9;itens.forEach(function(el,k){var x=Math.abs(el.getBoundingClientRect().left-b);if(x<d){d=x;m=k}});return m}
+  function vai(n){var b=box.getBoundingClientRect().left+pad,r=itens[n].getBoundingClientRect().left;box.scrollTo({left:box.scrollLeft+(r-b),behavior:'smooth'})}
+  function pausa(){pausaAte=Date.now()+9000}
+  ['pointerdown','touchstart','wheel','keydown','focusin'].forEach(function(e){box.addEventListener(e,pausa,{passive:true})});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){visivel=es[0].isIntersecting},{threshold:0}).observe(box)}else{visivel=true}
+  setInterval(function(){if(!visivel||document.hidden||Date.now()<pausaAte)return;vai((atual()+1)%itens.length)},3000);
+})();
+</script>
+<script>
+/* mede onde está o botão e começa o fundo ali */
+(function(){var b=document.getElementById('agendar');if(!b)return;
+function ajusta(){var t=b.getBoundingClientRect().top+window.pageYOffset;document.documentElement.style.setProperty('--fx-top',Math.max(0,Math.round(t-6))+'px')}
+ajusta();window.addEventListener('load',ajusta);window.addEventListener('resize',ajusta);window.addEventListener('orientationchange',ajusta);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ajusta);setTimeout(ajusta,600);})();
+</script>
+</body>
+</html>
